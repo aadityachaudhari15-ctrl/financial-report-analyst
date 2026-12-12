@@ -8,7 +8,7 @@ Infosys Ltd, Standalone Statement of Profit and Loss, FY2024-25 vs FY2025-26
 (source: Infosys Integrated Annual Report 2025-26, from the company's official website).
 
 ## Tech stack
-Python, Pandas, pdfplumber, Matplotlib, Jupyter Notebook, Git and GitHub
+Python, Pandas, pdfplumber, Matplotlib, Jupyter Notebook, Power BI, Git and GitHub
 
 ## Workflow
 1. Annual report PDF downloaded from the official investor website
@@ -45,6 +45,11 @@ financial-report-analyst/
 Install the libraries from requirements.txt, then run notebooks 01, 02, 03 in order.
 Place the annual report PDF at data/raw/annual_report.pdf first.
 
+## Dashboard
+Power BI dashboard (dashboard/financial_dashboard.pbix) with four KPI cards, a year slicer, and charts for revenue vs total expenses, profit margins and year-over-year growth.
+
+![Dashboard](dashboard/dashboard_screenshot.png)
+
 ## Limitations
 - Standalone figures only, not Consolidated
 - Only two years of data from one report
@@ -61,6 +66,7 @@ Educational project. Not investment advice.
 - **PDF parsing:** pdfplumber, text extraction, regular expressions (regex)
 - **Financial analysis:** year-over-year growth, net profit margin, PBT margin, expense ratio
 - **Data visualization:** Matplotlib
+- **Business intelligence:** Power BI (KPI cards, slicer, column and bar charts)
 - **Tools:** Jupyter Notebook, VS Code, Git and GitHub
 - **Documentation:** README writing, automated insight summary
 
