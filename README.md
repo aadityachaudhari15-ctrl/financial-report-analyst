@@ -67,6 +67,11 @@ Python, Pandas, pdfplumber, Matplotlib, Jupyter Notebook, HTML/CSS/JS (Dashboard
 - Extend to multi-year (3–5 years) and multi-company comparison (e.g., Infosys vs TCS)
 - Build a live Streamlit app if interactive PDF uploads are needed
 
+## Dashboard
+Power BI dashboard (dashboard/financial_dashboard.pbix) with four KPI cards, a year slicer, and charts for revenue vs total expenses, profit margins and year-over-year growth.
+
+![Dashboard](dashboard/dashboard_screenshot.png)
+
 ## Limitations
 - Standalone figures only, not Consolidated
 - Only two years of data from one report
