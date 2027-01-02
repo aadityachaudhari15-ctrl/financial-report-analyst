@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aaditya Chaudhari | Data Analyst Portfolio</title>
+  <meta name="description" content="Portfolio of Aaditya Chaudhari — Entry-level Data Analyst skilled in Excel, SQL, Python, Power BI, and deployed analytics dashboards." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Glow & Grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow glow-1" aria-hidden="true"></div>
+  <div class="bg-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#about" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="13" width="3.2" height="7" rx="1" fill="#38bdf8"/>
+            <rect x="10.4" y="8" width="3.2" height="12" rx="1" fill="#38bdf8"/>
+            <rect x="16.8" y="4" width="3.2" height="16" rx="1" fill="#2dd4bf"/>
+          </svg>
+        </span>
+        <span class="brand-name">Aaditya Chaudhari</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#about" class="nav-link active">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="Aaditya_Chaudhari_Resume.pdf" download="Aaditya_Chaudhari_Resume.pdf" class="btn btn-primary btn-sm">Resume</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / About Section -->
+    <section class="hero section" id="about">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="status-pill">
+              <span class="status-dot"></span>
+              <span>Data Analytics &middot; Business Intelligence &middot; SQL &amp; Power BI</span>
+            </div>
+
+            <h1 class="hero-title">Aaditya Chaudhari</h1>
+
+            <p class="hero-bio">
+              Entry-level Data Analyst with a BCA background and hands-on training in Excel, SQL, Python (Pandas), and Power BI. Built and deployed two end-to-end analytics projects: a Customer Churn Analytics platform on 7,032 records (live on Streamlit) and a Financial Report Analyst dashboard extracting Infosys Annual Report P&amp;L data (live on Vercel). Skilled in data cleaning, EDA, ratio analysis, SQL querying, and dashboard reporting.
+            </p>
+
+            <div class="hero-cta">
+              <a href="Aaditya_Chaudhari_Resume.pdf" download="Aaditya_Chaudhari_Resume.pdf" class="btn btn-primary btn-glow">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span>Download Resume</span>
+              </a>
+              <a href="mailto:chaudhariaaditya01@gmail.com" class="btn btn-secondary">Email Me</a>
+              <a href="tel:+917498393765" class="btn btn-secondary">+91 7498393765</a>
+            </div>
+
+            <div class="hero-meta">
+              <a href="https://github.com/aadityachaudhari15-ctrl" target="_blank" rel="noopener noreferrer">github.com/aadityachaudhari15-ctrl</a>
+              <span class="meta-dot">&middot;</span>
+              <a href="https://www.linkedin.com/in/aaditya-chaudhari-635b80304" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <span class="meta-dot">&middot;</span>
+              <span>Pune, Maharashtra, India</span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="avatar-ring">
+              <div class="avatar-inner">
+                <span class="avatar-initials">AC</span>
+                <span class="avatar-role">DATA ANALYST</span>
+                <div class="mini-bars" aria-hidden="true">
+                  <span style="height: 14px"></span>
+                  <span style="height: 22px"></span>
+                  <span style="height: 18px"></span>
+                  <span style="height: 30px"></span>
+                  <span style="height: 36px"></span>
+                </div>
+              </div>
+            </div>
+            <div class="avatar-badge">
+              BCA &middot; KBCNMU &middot; <span class="accent-green">CGPA 7.48</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- KPI Stat Cards -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-label">BCA CGPA</span>
+            <span class="stat-value accent-green">7.48 / 10</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Analytics Projects</span>
+            <span class="stat-value">2 Live</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Records Analyzed</span>
+            <span class="stat-value">7,032+ Records</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Core Toolkit</span>
+            <span class="stat-value">Excel &middot; SQL &middot; Py &middot; BI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <span class="eyebrow">SKILLS</span>
+        <h2 class="section-title">Technical Toolkit</h2>
+
+        <div class="skills-grid">
+          <article class="card skill-card">
+            <div class="card-head">
+              <span class="icon-badge badge-blue">SQL</span>
+              <h3>Programming &amp; Database</h3>
+            </div>
+            <div class="tag-group">
+              <span class="tag tag-highlight">Python</span>
+              <span class="tag tag-highlight">SQL</span>
+              <span class="tag">Joins</span>
+              <span class="tag">GROUP BY</span>
+              <span class="tag">HAVING</span>
+              <span class="tag">WHERE</span>
+              <span class="tag">Aggregate Functions</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <div class="card-head">
+              <span class="icon-badge badge-teal">BI</span>
+              <h3>Data Visualization</h3>
+            </div>
+            <div class="tag-group">
+              <span class="tag tag-highlight">Power BI</span>
+              <span class="tag tag-highlight">Dashboard Development</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">HTML/CSS/JS</span>
+              <span class="tag">KPI Reporting</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <div class="card-head">
+              <span class="icon-badge badge-purple">PY</span>
+              <h3>Python Libraries</h3>
+            </div>
+            <div class="tag-group">
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">pdfplumber</span>
+              <span class="tag">scikit-learn (basic)</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <div class="card-head">
+              <span class="icon-badge badge-green">DA</span>
+              <h3>Data Analysis</h3>
+            </div>
+            <div class="tag-group">
+              <span class="tag">Data Cleaning</span>
+              <span class="tag">Data Preprocessing</span>
+              <span class="tag">EDA</span>
+              <span class="tag">Data Visualization</span>
+              <span class="tag">Financial Ratio Analysis</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <div class="card-head">
+              <span class="icon-badge badge-amber">TL</span>
+              <h3>Deployment &amp; Tools</h3>
+            </div>
+            <div class="tag-group">
+              <span class="tag tag-highlight">Streamlit Cloud</span>
+              <span class="tag tag-highlight">Vercel</span>
+              <span class="tag">Excel</span>
+              <span class="tag">Jupyter Notebook</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <div class="card-head">
+              <span class="icon-badge badge-violet">CL</span>
+              <h3>Currently Learning</h3>
+            </div>
+            <div class="tag-group">
+              <span class="tag">Statistics</span>
+              <span class="tag">Tableau</span>
+              <span class="tag">Pivot Tables</span>
+              <span class="tag">Data Validation</span>
+              <span class="tag">Storytelling</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">PROJECTS</span>
+            <h2 class="section-title">Featured Analytics Work</h2>
+          </div>
+          <a href="https://github.com/aadityachaudhari15-ctrl" target="_blank" rel="noopener noreferrer" class="ext-link">
+            All repositories on GitHub &#8599;
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <div class="project-identity">
+                <span class="proj-badge proj-indigo">CC</span>
+                <div>
+                  <h3>AI SaaS Customer Analytics Platform</h3>
+                  <p class="project-sub">Customer Churn Analysis</p>
+                </div>
+              </div>
+              <span class="category-pill">Analytics &amp; ML</span>
+            </div>
+
+            <div class="metric-banner">
+              7,032 records &middot; ~80% model accuracy &middot; Live on Streamlit
+            </div>
+
+            <p class="project-desc">
+              End-to-end telecom customer churn platform analyzing why customers leave and which segments carry the highest churn risk using Python, SQL, scikit-learn, Power BI, and a live Streamlit web app.
+            </p>
+
+            <div class="tag-group">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">SQL</span>
+              <span class="tag">scikit-learn</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">Streamlit</span>
+            </div>
+
+            <div class="project-footer">
+              <button class="text-btn" data-project="churn">View Details</button>
+              <div class="btn-row">
+                <a href="https://ai-saas-customer-analytics-4l8st2x9fjcq5hhacha8hr.streamlit.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo</a>
+                <a href="https://github.com/aadityachaudhari15-ctrl/ai-saas-customer-analytics" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <div class="project-identity">
+                <span class="proj-badge proj-cyan">FR</span>
+                <div>
+                  <h3>Financial Report Analyst</h3>
+                  <p class="project-sub">Infosys Annual Report P&amp;L</p>
+                </div>
+              </div>
+              <span class="category-pill">Analytics &amp; BI</span>
+            </div>
+
+            <div class="metric-banner">
+              Revenue +8.95% &middot; Net Profit +14.25% &middot; Live on Vercel
+            </div>
+
+            <p class="project-desc">
+              Automated extraction and YoY financial analysis of Infosys Standalone P&amp;L (FY2024–25 vs FY2025–26) from annual report PDF using pdfplumber and Pandas, delivered via Power BI and an interactive Vercel dashboard.
+            </p>
+
+            <div class="tag-group">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">pdfplumber</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">Vercel</span>
+            </div>
+
+            <div class="project-footer">
+              <button class="text-btn" data-project="financial">View Details</button>
+              <div class="btn-row">
+                <a href="https://infosys-financial-dashboard.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo</a>
+                <a href="https://github.com/aadityachaudhari15-ctrl/financial-report-analyst" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Certification Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <span class="eyebrow">EXPERIENCE &amp; TRAINING</span>
+        <h2 class="section-title">Internship &amp; Certification</h2>
+
+        <div class="two-col-grid">
+          <article class="card info-card">
+            <div class="info-head">
+              <div>
+                <h3>Trainee, Analytics Engineer (Intern)</h3>
+                <p class="info-sub">Cravita Technologies India Pvt Ltd, Pune</p>
+              </div>
+              <span class="date-pill">07/2026 – Present</span>
+            </div>
+            <ul class="clean-list">
+              <li>Selected for a 6-month structured Data Analytics training program at Fortune Cloud Technologies, Pune, followed by a live project with Cravita Technologies.</li>
+              <li>Practising on real-world datasets using Excel, SQL, Python, and Power BI through structured assignments, KPI dashboards, and end-to-end portfolio projects.</li>
+            </ul>
+          </article>
+
+          <article class="card info-card">
+            <div class="info-head">
+              <div>
+                <h3>Data Analytics Course</h3>
+                <p class="info-sub">Fortune Cloud Technologies, Pune</p>
+              </div>
+              <span class="date-pill date-amber">07/2026 – In progress</span>
+            </div>
+            <ul class="clean-list">
+              <li>Comprehensive hands-on training covering Excel, SQL querying, Python (Pandas, NumPy, Matplotlib), Power BI dashboard development, and real-world case studies.</li>
+              <li>Built and deployed two end-to-end analytics projects during the program, now live on Streamlit Cloud and Vercel.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <span class="eyebrow">EDUCATION</span>
+        <h2 class="section-title">Academic Background</h2>
+
+        <div class="two-col-grid">
+          <article class="card info-card">
+            <div class="info-head">
+              <div>
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <p class="info-sub">Dhanaji Nana Mahavidyalaya, Faizpur, Jalgaon</p>
+              </div>
+              <span class="date-pill">2026</span>
+            </div>
+            <p class="edu-detail">Kavayitri Bahinabai Chaudhari North Maharashtra University (KBCNMU), Jalgaon</p>
+            <div class="metric-banner metric-inline">CGPA: 7.48 / 10</div>
+          </article>
+
+          <article class="card info-card">
+            <div class="info-head">
+              <div>
+                <h3>Higher Secondary Certificate (12th)</h3>
+                <p class="info-sub">Dhanaji Nana Mahavidyalaya, Faizpur, Jalgaon</p>
+              </div>
+              <span class="date-pill">2022</span>
+            </div>
+            <p class="edu-detail">Maharashtra State Board</p>
+            <div class="metric-banner metric-inline">Percentage: 74.67%</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="card contact-card">
+          <div>
+            <span class="eyebrow">CONTACT</span>
+            <h2 class="section-title contact-title">Let's Connect</h2>
+            <p class="contact-desc">
+              Open to Data Analyst, Junior Data Analyst, and Analytics Intern opportunities. Feel free to reach out or download my resume below.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="Aaditya_Chaudhari_Resume.pdf" download="Aaditya_Chaudhari_Resume.pdf" class="btn btn-primary btn-glow">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="mailto:chaudhariaaditya01@gmail.com" class="btn btn-secondary">chaudhariaaditya01@gmail.com</a>
+            <a href="https://www.linkedin.com/in/aaditya-chaudhari-635b80304" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+            <a href="https://github.com/aadityachaudhari15-ctrl" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2027 Aaditya Chaudhari &middot; Data Analyst Portfolio</span>
+      <span>Pune, Maharashtra, India</span>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="eyebrow" id="modalCategory">PROJECT</span>
+      <h3 id="modalTitle" class="modal-title"></h3>
+      <div class="metric-banner" id="modalMetric"></div>
+
+      <div class="modal-section">
+        <h4>Problem Statement</h4>
+        <p id="modalProblem"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Approach</h4>
+        <p id="modalApproach"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Key Results</h4>
+        <ul id="modalResults" class="clean-list"></ul>
+      </div>
+
+      <div class="modal-actions">
+        <a id="modalLive" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo</a>
+        <a id="modalGithub" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">View on GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
