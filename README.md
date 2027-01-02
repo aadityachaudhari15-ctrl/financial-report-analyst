@@ -4,6 +4,8 @@ A Python project that extracts key figures from a company's annual report (PDF),
 cleans the data, calculates growth and ratios, visualizes year-wise performance,
 and builds an interactive HTML dashboard.
 
+**Live Dashboard:** https://infosys-financial-dashboard.vercel.app/
+
 ## Company analysed
 Infosys Ltd, Standalone Statement of Profit and Loss, FY2024-25 vs FY2025-26
 (source: Infosys Integrated Annual Report 2025-26, from the company's official website).

@@ -111,6 +111,7 @@ def build_dashboard():
     .kpi-sub {{ font-size: 0.85rem; color: var(--muted); }}
     .pos {{ color: var(--green); font-weight: 600; }}
     .neg {{ color: var(--red); font-weight: 600; }}
+    .warn {{ color: var(--orange); font-weight: 600; }}
     .tabs {{
       display: flex;
       gap: 8px;
@@ -309,7 +310,10 @@ def build_dashboard():
     kpiNames.forEach((name) => {{
       const m = byName(name);
       if (!m) return;
-      const cls = m["Growth_%"] >= 0 ? "pos" : "neg";
+      const isExpense = name === "Total Expenses";
+      const cls = isExpense
+        ? (m["Growth_%"] > 0 ? "warn" : "pos")
+        : (m["Growth_%"] >= 0 ? "pos" : "neg");
       const sign = m["Growth_%"] >= 0 ? "+" : "";
       kpiGrid.innerHTML += `
         <div class="kpi-card">
@@ -424,7 +428,7 @@ def build_dashboard():
       const pbeText = pbe && pbe["Growth_%"] !== null
         ? `; profit before exceptional item grew ${{pctSpan(pbe["Growth_%"])}}`
         : "";
-      obsItems.push(`<li><strong style="color: var(--text);">Exceptional item impact:</strong> ${{currKey}} includes a ${{DATA.unit}} ${{fmt(excItem[currKey])}} charge for ${{excItem.Metric}}${{pbeText}}.</li>`);
+      obsItems.push(`<li><strong style="color: var(--text);">Exceptional item impact:</strong> ${{currKey}} includes a &#8377;${{fmt(excItem[currKey])}} Cr charge for ${{excItem.Metric}}${{pbeText}}.</li>`);
     }}
 
     if (rPrev && rCurr && rPrev["Expense Ratio %"] !== undefined && rCurr["Expense Ratio %"] !== undefined) {{
